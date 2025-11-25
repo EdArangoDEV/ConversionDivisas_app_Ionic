@@ -1,0 +1,71 @@
+
+#container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* centra horizontalmente */
+  text-align: center;
+  width: 100%;
+  padding: 0 10px;
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+  color: #8c8c8c;
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+/* Se asegura que el ion-label flotante esté centrado y con espacio abajo */
+ion-label[position="floating"] {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+ion-item {
+  margin-top: 20px;
+  width: 250px;  /* ancho fijo para no ocupar todo el ancho */
+}
+
+ion-input {
+  margin-top: 30px;
+  font-size: 1rem;
+  padding: 10px;
+  text-align: center;
+}
+
+ion-button {
+  background-color: #3880ff;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  width: 200px; /* ancho fijo */
+  margin-top: 10px;
+}
+
+ion-button:hover {
+  background-color: #3171e0;
+}
+
+ion-text {
+  font-weight: 600;
+  color: #068fff;
+  width: 300px;
+  margin-top: 15px;
+  text-align: center;
+}

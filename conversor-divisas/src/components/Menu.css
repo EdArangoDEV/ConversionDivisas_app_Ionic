@@ -1,0 +1,13 @@
+#inbox-list {
+  margin-top: 30px;
+}
+
+ion-list-header {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #222428;
+}
+
+ion-item.selected {
+  background-color: #d0eaff;
+}
